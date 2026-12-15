@@ -65,7 +65,7 @@ EOF
   echo "  2. Install dependencies: mix deps.get"
   echo "  3. Create database: mix ecto.create"
   echo "  4. Run migrations: mix ecto.migrate"
-  echo "  5. Start Phoenix: mix phx.server (or 'ps')"
+  echo "  5. Start Phoenix: mix phx.server (or 'pxs')"
   echo ""
   echo "Docker services:"
   echo "  📊 PostgreSQL: localhost:5432"
@@ -76,8 +76,8 @@ EOF
   echo "  docker.up    - Start all services"
   echo "  docker.down  - Stop all services"
   echo "  db.setup     - Start Docker + setup database"
-  echo "  ps           - Start Phoenix server"
-  echo "  psd          - Start Phoenix with IEx"
+  echo "  pxs          - Start Phoenix server"
+  echo "  pxsd         - Start Phoenix with IEx"
 }
 
 # Quick Phoenix project setup (new + Docker + deps + db)
@@ -110,7 +110,7 @@ phnx_quick() {
   mix ecto.setup || return 1
 
   echo ""
-  echo "🎉 Project ready! Start with: mix phx.server (or 'ps')"
+  echo "🎉 Project ready! Start with: mix phx.server (or 'pxs')"
 }
 
 # Open Phoenix routes in browser
