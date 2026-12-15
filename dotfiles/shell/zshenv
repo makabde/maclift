@@ -1,0 +1,8 @@
+# Every zsh reads this file, login or not, interactive or not. That includes
+# `zsh -c` from scripts, editor tasks and coding agents, which skip zprofile
+# and zshrc. Keep it to PATH lines that must reach those shells too, and keep
+# it quiet: no output, nothing that waits for input.
+
+# OrbStack: docker, kubectl and orb on PATH, plus their completions.
+# Does nothing when OrbStack isn't installed.
+source ~/.orbstack/shell/init.zsh 2>/dev/null || :
