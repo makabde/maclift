@@ -17,8 +17,8 @@ alias db.rollback="mix ecto.rollback"
 alias db.shell="docker compose exec postgres psql -U postgres"
 
 # Phoenix server shortcuts
-alias ps="docker compose up -d && mix phx.server"
-alias psd="docker compose up -d && iex -S mix phx.server"
+alias pxs="docker compose up -d && mix phx.server"
+alias pxsd="docker compose up -d && iex -S mix phx.server"
 
 # Mix shortcuts
 alias mc="mix compile"
