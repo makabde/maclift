@@ -26,5 +26,5 @@ toolchain_needs hex toolchain_has_archive hex
 toolchain_mix archive.install hex phx_new --force
 
 if ! command -v docker >/dev/null 2>&1 && ! command -v psql >/dev/null 2>&1; then
-  maclift_note "Phoenix needs Postgres: turn on Docker Desktop and use the phoenix-docker template, or brew install postgresql@17"
+  maclift_note "Phoenix needs Postgres: turn on OrbStack and use the phoenix-docker template, or brew install postgresql@17"
 fi
